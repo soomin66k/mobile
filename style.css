@@ -1,0 +1,206 @@
+/* index */
+
+.video_wrap{
+    position: absolute;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    z-index: 1;
+}
+
+.video {
+    min-width: 110%;
+    min-height: 110%;
+    display: block;
+}
+
+
+.bt_00{
+    z-index: 10;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 10%;
+}
+
+/* sub */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    margin: 0;
+}
+
+img{
+    display: block; 
+}
+
+.box{
+    width: 100%;
+    position: relative;
+}
+
+/* a 박스  */
+.a_box{
+    width: 100%;
+    height: 1052px;
+    background-color: #fff;
+    overflow: hidden;
+}
+
+.a_1{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.a_2,.a_3{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.a_2{
+    top: 160px;
+    width: 240px;
+    z-index: 2;
+}
+
+.a_3{
+    top: 746px;
+    width: 300px;
+    z-index: 3;
+}
+
+/*  b 박스  */
+.b_box{
+    width: 100%;
+    height: 1500px;
+    background-color: #fff;
+    overflow: hidden;
+}
+
+.b_1{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 420px;
+}
+
+/* c 박스  */
+.c_box{
+    position: relative;
+}
+
+.c_wrap{
+    position: absolute;
+    left: 50%;
+    top: 30px;
+    transform: translateX(-50%);
+}
+
+.c_2 {
+    width: 400px;
+}
+
+/* d 박스 */
+.d_box{
+    position: relative;
+}
+
+.d_wrap{
+    position: absolute;
+    left: 50%;
+    top: 30px;
+    transform: translateX(-50%);
+}
+
+.d_2{
+    width: 400px;
+}
+
+/* e 박스 */
+.e_box{
+    position: relative;
+}
+
+.e_wrap{
+    position: absolute;
+    left: 50%;
+    top: 30px;
+    transform: translateX(-50%);
+}
+
+.e_2{
+    width: 400px;
+}
+
+/* f 박스 */
+.f_box{
+    position: relative;
+}
+
+.f_wrap{
+    position: absolute;
+    left: 50%;
+    top: 30px;
+    transform: translateX(-50%);
+}
+
+.f_2{
+    width: 400px;
+}
+
+/* g 박스 */
+.g_box{
+    position: relative;
+}
+
+.g_wrap{
+    position: absolute;
+    left: 50%;
+    top: 30px;
+    transform: translateX(-50%);
+}
+
+.g_2{
+    width: 400px;
+}
+
+/* h 박스 */
+.h_box{
+    width: 100%;
+    height: 570px;
+    background-color: #fff;
+    overflow: hidden;
+    position: relative;
+}
+
+.h_1{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100%;
+}
+
+.h_2{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 300px;
+    top: 95px;
+}
+
+.h_3{
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 300px;
+    top: 400px;
+}
